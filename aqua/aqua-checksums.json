@@ -31,28 +31,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oras-project/oras/v1.4.0/oras_1.4.0_darwin_amd64.tar.gz",
-      "checksum": "17D5C1B435023FE86C3A36BFBF048AC352C61484350C5250CE31131F104A2802",
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_darwin_amd64.tar.gz",
+      "checksum": "4A3B4F6840243BDCC0B7EC6680DAF55FBFA5B925182255901FC5175D65FDA2F2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oras-project/oras/v1.4.0/oras_1.4.0_darwin_arm64.tar.gz",
-      "checksum": "0A7F499BB28793A97BD0939DE8654607E753FF6082FD72697A700868B9CDAB53",
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_darwin_arm64.tar.gz",
+      "checksum": "A863B01FCD45366C9EB203A4A3665675D23201EA50C86C180CFCD66C25D00360",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oras-project/oras/v1.4.0/oras_1.4.0_linux_amd64.tar.gz",
-      "checksum": "D8E1DCE2FD8CE996F1D901845B688EB0CF505A6082897606F053825BB47935D1",
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_linux_amd64.tar.gz",
+      "checksum": "A3F9600EDE822FA0EACC1160CB27243C1253F62CF2DDADA7BEBE203C551E6BB6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oras-project/oras/v1.4.0/oras_1.4.0_linux_arm64.tar.gz",
-      "checksum": "0791FC200831563E498638D30E8EE8AAC20AD1DA2610760120FE3F770E12A8A4",
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_linux_arm64.tar.gz",
+      "checksum": "26A0CC897D9237B828C997B767D096798CDB46184183E20765D623EDAF3EBA95",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/oras-project/oras/v1.4.0/oras_1.4.0_windows_amd64.zip",
-      "checksum": "C70D25E3463A161A5AEEDDD9FE5EF882C811DDE8115AB0883C0B87D3F0C50832",
+      "id": "github_release/github.com/oras-project/oras/v1.5.0/oras_1.5.0_windows_amd64.zip",
+      "checksum": "251DD31946534B14B771F965EC96EBE6547E8E07D85A232754CE3FF9E966A643",
       "algorithm": "sha256"
     },
     {
